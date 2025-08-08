@@ -5,9 +5,7 @@ authors = []
 
 [addresses]
 
-spike_staking = "0x3045d27b5fada1e30897a741fb184e48ef0bff3717aea23918ebc1e5c7153083"
-liquid_staking_sup = "0x3045d27b5fada1e30897a741fb184e48ef0bff3717aea23918ebc1e5c7153083"
-THANK = "0x3045d27b5fada1e30897a741fb184e48ef0bff3717aea23918ebc1e5c7153083"
+liquid_staking_sup = ""
 
 [dev-addresses]
 
