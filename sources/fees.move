@@ -1,5 +1,4 @@
 module liquid_staking_sup::fees {
-    // Using Supra standard libraries
     use std::error;
     friend liquid_staking_sup::liquid_staking;
 
